@@ -1,8 +1,8 @@
 # Welcome to the SQLDeployment wiki!
 
-To show as part of SQLDay 2021.
+To show as part of SQL Saturday L.A.
 
-![SQLDay logo](https://sqlday.pl/wp-content/uploads/2017/11/SQLDay-logo.png)
+![SQL Saturday LA logo](	https://sqlsaturday.com/assets/img/logos/sqlsatla-logo_large.jpg)
 
 
 
