@@ -1,6 +1,6 @@
 # Welcome to the SQLDeployment wiki!
 
-To show as part of Azure User Group Sweden.
+To show as part of PASS Summit 2021.
 
 
 
